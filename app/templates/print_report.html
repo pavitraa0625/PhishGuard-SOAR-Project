@@ -1,0 +1,159 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <title>{{ report.incident_id }} Incident Report</title>
+    <style>
+      body {
+        margin: 32px;
+        color: #162033;
+        font-family: Arial, sans-serif;
+        line-height: 1.45;
+      }
+
+      h1 {
+        margin-bottom: 4px;
+      }
+
+      h2 {
+        margin-top: 28px;
+        border-bottom: 1px solid #d8dee8;
+        padding-bottom: 6px;
+      }
+
+      .toolbar {
+        display: flex;
+        justify-content: flex-end;
+        margin-bottom: 18px;
+      }
+
+      button {
+        border: 0;
+        border-radius: 8px;
+        padding: 10px 14px;
+        background: #1f6feb;
+        color: white;
+        font-weight: 700;
+        cursor: pointer;
+      }
+
+      .meta {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 12px;
+        margin: 18px 0;
+      }
+
+      .box {
+        border: 1px solid #d8dee8;
+        border-radius: 8px;
+        padding: 12px;
+      }
+
+      table {
+        width: 100%;
+        border-collapse: collapse;
+        margin-top: 10px;
+      }
+
+      th,
+      td {
+        border-bottom: 1px solid #e5e9f0;
+        padding: 8px;
+        text-align: left;
+        vertical-align: top;
+      }
+
+      th {
+        background: #f4f7fb;
+      }
+
+      code {
+        word-break: break-all;
+      }
+
+      @media print {
+        body {
+          margin: 18mm;
+        }
+
+        .toolbar {
+          display: none;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <div class="toolbar">
+      <button onclick="window.print()">Save as PDF</button>
+    </div>
+
+    <h1>PhishGuard SOAR Incident Report</h1>
+    <p>{{ report.incident_id }} | MITRE ATT&CK: T1566, T1598</p>
+
+    <div class="meta">
+      <div class="box"><strong>Severity</strong><br>{{ report.risk.severity }}</div>
+      <div class="box"><strong>Risk Score</strong><br>{{ report.risk.score }}/100</div>
+      <div class="box"><strong>Runtime</strong><br>{{ report.execution_seconds }}s</div>
+    </div>
+
+    <h2>Email</h2>
+    <p><strong>Sender:</strong> {{ report.email.sender }}</p>
+    <p><strong>Subject:</strong> {{ report.email.subject }}</p>
+    <p><strong>Message ID:</strong> <code>{{ report.email.message_id }}</code></p>
+
+    <h2>Extracted IoCs</h2>
+    <table>
+      <thead><tr><th>Type</th><th>Value</th></tr></thead>
+      <tbody>
+        {% for url in report.email.urls %}
+        <tr><td>URL</td><td>{{ url }}</td></tr>
+        {% endfor %}
+        {% for domain in report.email.domains %}
+        <tr><td>Domain</td><td>{{ domain }}</td></tr>
+        {% endfor %}
+        {% for email in report.email.emails %}
+        <tr><td>Email</td><td>{{ email }}</td></tr>
+        {% endfor %}
+        {% for attachment in report.email.attachments %}
+        <tr>
+          <td>Attachment</td>
+          <td>{{ attachment.filename }} | {{ attachment.risk_level }} | SHA256 {{ attachment.sha256 }}</td>
+        </tr>
+        {% endfor %}
+      </tbody>
+    </table>
+
+    <h2>Threat Intelligence</h2>
+    <table>
+      <thead><tr><th>IoC</th><th>Source</th><th>Verdict</th><th>Score</th></tr></thead>
+      <tbody>
+        {% for enrichment in report.enrichments %}
+        <tr>
+          <td>{{ enrichment.ioc }}</td>
+          <td>{{ enrichment.source }}</td>
+          <td>{{ enrichment.verdict }}</td>
+          <td>{{ enrichment.score }}</td>
+        </tr>
+        {% endfor %}
+      </tbody>
+    </table>
+
+    <h2>Triage Reasons</h2>
+    <ul>
+      {% for reason in report.risk.reasons %}
+      <li>{{ reason }}</li>
+      {% endfor %}
+    </ul>
+
+    <h2>Response Actions</h2>
+    <ul>
+      {% for action in report.actions %}
+      <li><strong>{{ action.action }}</strong>: {{ action.status }} - {{ action.details }}</li>
+      {% endfor %}
+    </ul>
+
+    <h2>Recommendation</h2>
+    <p>{{ report.risk.recommendation }}</p>
+  </body>
+</html>

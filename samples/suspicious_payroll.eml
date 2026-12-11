@@ -1,0 +1,16 @@
+From: HR Payroll <payroll@payroll-update.example>
+To: staff@company.local
+Subject: Payroll update required before salary release
+Date: Sat, 23 May 2026 10:10:00 +0530
+Message-ID: <payroll-suspicious-003@payroll-update.example>
+MIME-Version: 1.0
+Content-Type: text/plain; charset=UTF-8
+
+Dear employee,
+
+Please review your salary account information before the next payment cycle.
+Use this portal:
+http://payroll-update.example/profile
+
+Regards,
+HR Payroll

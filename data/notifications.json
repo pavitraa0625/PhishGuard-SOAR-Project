@@ -1,0 +1,409 @@
+[
+  {
+    "timestamp": "2026-05-23T04:44:50.703998+00:00",
+    "title": "Phishing triage: LOW",
+    "message_id": "newsletter-004@newsletter.example.org",
+    "subject": "Weekly security awareness newsletter",
+    "sender": "Company Newsletter <news@newsletter.example.org>",
+    "risk_score": 4
+  },
+  {
+    "timestamp": "2026-05-23T04:45:19.245525+00:00",
+    "title": "Phishing triage: HIGH",
+    "message_id": "m365-phish-001@micros0ft-alerts.com",
+    "subject": "Urgent: Microsoft 365 password reset required",
+    "sender": "Microsoft Security Team <security@micros0ft-alerts.com>",
+    "risk_score": 100
+  },
+  {
+    "timestamp": "2026-05-23T05:10:25.818289+00:00",
+    "title": "Phishing triage: HIGH",
+    "message_id": "m365-phish-001@micros0ft-alerts.com",
+    "subject": "Urgent: Microsoft 365 password reset required",
+    "sender": "Microsoft Security Team <security@micros0ft-alerts.com>",
+    "risk_score": 100
+  },
+  {
+    "timestamp": "2026-05-23T05:10:35.091658+00:00",
+    "title": "Phishing triage: LOW",
+    "message_id": "newsletter-004@newsletter.example.org",
+    "subject": "Weekly security awareness newsletter",
+    "sender": "Company Newsletter <news@newsletter.example.org>",
+    "risk_score": 26
+  },
+  {
+    "timestamp": "2026-05-23T05:10:35.121913+00:00",
+    "title": "Phishing triage: HIGH",
+    "message_id": "bank-phish-002@secure-bank-verify.net",
+    "subject": "Payment blocked: verify your account now",
+    "sender": "Secure Bank Alerts <alerts@secure-bank-verify.net>",
+    "risk_score": 100
+  },
+  {
+    "timestamp": "2026-05-23T05:10:35.147807+00:00",
+    "title": "Phishing triage: HIGH",
+    "message_id": "m365-phish-001@micros0ft-alerts.com",
+    "subject": "Urgent: Microsoft 365 password reset required",
+    "sender": "Microsoft Security Team <security@micros0ft-alerts.com>",
+    "risk_score": 100
+  },
+  {
+    "timestamp": "2026-05-23T05:10:35.166448+00:00",
+    "title": "Phishing triage: HIGH",
+    "message_id": "payroll-suspicious-003@payroll-update.example",
+    "subject": "Payroll update required before salary release",
+    "sender": "HR Payroll <payroll@payroll-update.example>",
+    "risk_score": 83
+  },
+  {
+    "timestamp": "2026-05-23T05:11:06.892602+00:00",
+    "title": "Phishing triage: LOW",
+    "message_id": "newsletter-004@newsletter.example.org",
+    "subject": "Weekly security awareness newsletter",
+    "sender": "Company Newsletter <news@newsletter.example.org>",
+    "risk_score": 26
+  },
+  {
+    "timestamp": "2026-05-23T05:11:06.912597+00:00",
+    "title": "Phishing triage: HIGH",
+    "message_id": "bank-phish-002@secure-bank-verify.net",
+    "subject": "Payment blocked: verify your account now",
+    "sender": "Secure Bank Alerts <alerts@secure-bank-verify.net>",
+    "risk_score": 100
+  },
+  {
+    "timestamp": "2026-05-23T05:11:06.924383+00:00",
+    "title": "Phishing triage: HIGH",
+    "message_id": "m365-phish-001@micros0ft-alerts.com",
+    "subject": "Urgent: Microsoft 365 password reset required",
+    "sender": "Microsoft Security Team <security@micros0ft-alerts.com>",
+    "risk_score": 100
+  },
+  {
+    "timestamp": "2026-05-23T05:11:06.938176+00:00",
+    "title": "Phishing triage: HIGH",
+    "message_id": "payroll-suspicious-003@payroll-update.example",
+    "subject": "Payroll update required before salary release",
+    "sender": "HR Payroll <payroll@payroll-update.example>",
+    "risk_score": 71
+  },
+  {
+    "timestamp": "2026-05-23T05:11:33.147894+00:00",
+    "title": "Phishing triage: LOW",
+    "message_id": "newsletter-004@newsletter.example.org",
+    "subject": "Weekly security awareness newsletter",
+    "sender": "Company Newsletter <news@newsletter.example.org>",
+    "risk_score": 26
+  },
+  {
+    "timestamp": "2026-05-23T05:11:33.158196+00:00",
+    "title": "Phishing triage: HIGH",
+    "message_id": "bank-phish-002@secure-bank-verify.net",
+    "subject": "Payment blocked: verify your account now",
+    "sender": "Secure Bank Alerts <alerts@secure-bank-verify.net>",
+    "risk_score": 100
+  },
+  {
+    "timestamp": "2026-05-23T05:11:33.189861+00:00",
+    "title": "Phishing triage: HIGH",
+    "message_id": "m365-phish-001@micros0ft-alerts.com",
+    "subject": "Urgent: Microsoft 365 password reset required",
+    "sender": "Microsoft Security Team <security@micros0ft-alerts.com>",
+    "risk_score": 100
+  },
+  {
+    "timestamp": "2026-05-23T05:11:33.205681+00:00",
+    "title": "Phishing triage: MEDIUM",
+    "message_id": "payroll-suspicious-003@payroll-update.example",
+    "subject": "Payroll update required before salary release",
+    "sender": "HR Payroll <payroll@payroll-update.example>",
+    "risk_score": 65
+  },
+  {
+    "timestamp": "2026-05-23T05:32:22.755339+00:00",
+    "title": ":rotating_light: [HIGH] Phishing Detected",
+    "incident_id": "INC-20260523-053222",
+    "message_id": "m365-phish-001@micros0ft-alerts.com",
+    "subject": "Urgent: Microsoft 365 password reset required",
+    "sender": "Microsoft Security Team <security@micros0ft-alerts.com>",
+    "risk_score": 100,
+    "severity": "HIGH",
+    "top_iocs": [
+      "http://m365-secure-login.com/reset?user=employee@company.local",
+      "company.local",
+      "m365-secure-login.com",
+      "micros0ft-alerts.com"
+    ],
+    "actions": [
+      "Email quarantined (success)",
+      "IoC added to proxy blocklist (success)",
+      "IoC added to proxy blocklist (success)",
+      "IoC added to proxy blocklist (success)",
+      "IoC added to proxy blocklist (success)",
+      "Local incident ticket generated (success)"
+    ],
+    "report_path": "C:\\Users\\Meghana\\Downloads\\SOAR_PROJECT\\reports\\INC-20260523-053222.md",
+    "mitre": "T1566 - Phishing, T1598 - Phishing for Information"
+  },
+  {
+    "timestamp": "2026-05-23T05:38:01.895765+00:00",
+    "title": ":white_check_mark: [LOW] Phishing Detected",
+    "incident_id": "INC-20260523-053801",
+    "message_id": "newsletter-004@newsletter.example.org",
+    "subject": "Weekly security awareness newsletter",
+    "sender": "Company Newsletter <news@newsletter.example.org>",
+    "risk_score": 26,
+    "severity": "LOW",
+    "top_iocs": [
+      "https://newsletter.example.org/security-awareness",
+      "newsletter.example.org"
+    ],
+    "actions": [],
+    "report_path": "C:\\Users\\Meghana\\Downloads\\SOAR_PROJECT\\reports\\INC-20260523-053801.md",
+    "mitre": "T1566 - Phishing, T1598 - Phishing for Information"
+  },
+  {
+    "timestamp": "2026-05-23T05:38:01.912734+00:00",
+    "title": ":rotating_light: [HIGH] Phishing Detected",
+    "incident_id": "INC-20260523-053801",
+    "message_id": "invoice-attachment-005@payment-verify-alert.com",
+    "subject": "Urgent invoice payment verification required",
+    "sender": "Billing Support <billing@payment-verify-alert.com>",
+    "risk_score": 100,
+    "severity": "HIGH",
+    "top_iocs": [
+      "http://payment-verify-alert.com/invoice/login?email=finance@company.local",
+      "company.local",
+      "payment-verify-alert.com",
+      "secure_invoice.html sha256=779736db3327d7646c84780c... risk=HIGH"
+    ],
+    "actions": [
+      "Email quarantined (success)",
+      "IoC added to proxy blocklist (success)",
+      "IoC added to proxy blocklist (success)",
+      "IoC added to proxy blocklist (success)",
+      "Local incident ticket generated (success)"
+    ],
+    "report_path": "C:\\Users\\Meghana\\Downloads\\SOAR_PROJECT\\reports\\INC-20260523-053801.md",
+    "mitre": "T1566 - Phishing, T1598 - Phishing for Information"
+  },
+  {
+    "timestamp": "2026-05-23T05:38:01.926606+00:00",
+    "title": ":rotating_light: [HIGH] Phishing Detected",
+    "incident_id": "INC-20260523-053801",
+    "message_id": "bank-phish-002@secure-bank-verify.net",
+    "subject": "Payment blocked: verify your account now",
+    "sender": "Secure Bank Alerts <alerts@secure-bank-verify.net>",
+    "risk_score": 100,
+    "severity": "HIGH",
+    "top_iocs": [
+      "http://secure-bank-verify.net/customer/restore",
+      "secure-bank-verify.net",
+      "invoice.html sha256=3dffc1303809f7294bc6a63a... risk=HIGH"
+    ],
+    "actions": [
+      "Email quarantined (success)",
+      "IoC added to proxy blocklist (success)",
+      "IoC added to proxy blocklist (success)",
+      "Local incident ticket generated (success)"
+    ],
+    "report_path": "C:\\Users\\Meghana\\Downloads\\SOAR_PROJECT\\reports\\INC-20260523-053801.md",
+    "mitre": "T1566 - Phishing, T1598 - Phishing for Information"
+  },
+  {
+    "timestamp": "2026-05-23T05:38:01.938683+00:00",
+    "title": ":rotating_light: [HIGH] Phishing Detected",
+    "incident_id": "INC-20260523-053801",
+    "message_id": "m365-phish-001@micros0ft-alerts.com",
+    "subject": "Urgent: Microsoft 365 password reset required",
+    "sender": "Microsoft Security Team <security@micros0ft-alerts.com>",
+    "risk_score": 100,
+    "severity": "HIGH",
+    "top_iocs": [
+      "http://m365-secure-login.com/reset?user=employee@company.local",
+      "company.local",
+      "m365-secure-login.com",
+      "micros0ft-alerts.com"
+    ],
+    "actions": [
+      "Email quarantined (success)",
+      "IoC added to proxy blocklist (success)",
+      "IoC added to proxy blocklist (success)",
+      "IoC added to proxy blocklist (success)",
+      "IoC added to proxy blocklist (success)",
+      "Local incident ticket generated (success)"
+    ],
+    "report_path": "C:\\Users\\Meghana\\Downloads\\SOAR_PROJECT\\reports\\INC-20260523-053801.md",
+    "mitre": "T1566 - Phishing, T1598 - Phishing for Information"
+  },
+  {
+    "timestamp": "2026-05-23T05:38:01.946807+00:00",
+    "title": ":warning: [MEDIUM] Phishing Detected",
+    "incident_id": "INC-20260523-053801",
+    "message_id": "payroll-suspicious-003@payroll-update.example",
+    "subject": "Payroll update required before salary release",
+    "sender": "HR Payroll <payroll@payroll-update.example>",
+    "risk_score": 65,
+    "severity": "MEDIUM",
+    "top_iocs": [
+      "http://payroll-update.example/profile",
+      "payroll-update.example"
+    ],
+    "actions": [
+      "Email quarantined (success)",
+      "Local incident ticket generated (success)"
+    ],
+    "report_path": "C:\\Users\\Meghana\\Downloads\\SOAR_PROJECT\\reports\\INC-20260523-053801.md",
+    "mitre": "T1566 - Phishing, T1598 - Phishing for Information"
+  },
+  {
+    "timestamp": "2026-05-23T05:38:17.787189+00:00",
+    "title": ":rotating_light: [HIGH] Phishing Detected",
+    "incident_id": "INC-20260523-053817",
+    "message_id": "invoice-attachment-005@payment-verify-alert.com",
+    "subject": "Urgent invoice payment verification required",
+    "sender": "Billing Support <billing@payment-verify-alert.com>",
+    "risk_score": 100,
+    "severity": "HIGH",
+    "top_iocs": [
+      "http://payment-verify-alert.com/invoice/login?email=finance@company.local",
+      "company.local",
+      "payment-verify-alert.com",
+      "secure_invoice.html sha256=779736db3327d7646c84780c... risk=HIGH"
+    ],
+    "actions": [
+      "Email quarantined (success)",
+      "IoC added to proxy blocklist (success)",
+      "IoC added to proxy blocklist (success)",
+      "IoC added to proxy blocklist (success)",
+      "Local incident ticket generated (success)"
+    ],
+    "report_path": "C:\\Users\\Meghana\\Downloads\\SOAR_PROJECT\\reports\\INC-20260523-053817.md",
+    "mitre": "T1566 - Phishing, T1598 - Phishing for Information"
+  },
+  {
+    "timestamp": "2026-05-23T05:44:28.114840+00:00",
+    "title": ":rotating_light: [HIGH] Phishing Detected",
+    "incident_id": "INC-20260523-054428",
+    "message_id": "invoice-attachment-005@payment-verify-alert.com",
+    "subject": "Urgent invoice payment verification required",
+    "sender": "Billing Support <billing@payment-verify-alert.com>",
+    "risk_score": 100,
+    "severity": "HIGH",
+    "top_iocs": [
+      "http://payment-verify-alert.com/invoice/login?email=finance@company.local",
+      "company.local",
+      "payment-verify-alert.com",
+      "secure_invoice.html sha256=779736db3327d7646c84780c... risk=HIGH"
+    ],
+    "actions": [
+      "Email quarantined (success)",
+      "IoC added to proxy blocklist (success)",
+      "IoC added to proxy blocklist (success)",
+      "IoC added to proxy blocklist (success)",
+      "Local incident ticket generated (success)"
+    ],
+    "report_path": "C:\\Users\\Meghana\\Downloads\\SOAR_PROJECT\\reports\\INC-20260523-054428.md",
+    "mitre": "T1566 - Phishing, T1598 - Phishing for Information"
+  },
+  {
+    "timestamp": "2026-05-23T05:46:50.433974+00:00",
+    "title": ":rotating_light: [HIGH] Phishing Detected",
+    "incident_id": "INC-20260523-054650",
+    "message_id": "sharepoint-tricky-006@sharep0int-online.co",
+    "subject": "Meghana shared \"Q4 Security Review\" with you",
+    "sender": "SharePoint Online <no-reply@sharep0int-online.co>",
+    "risk_score": 100,
+    "severity": "HIGH",
+    "top_iocs": [
+      "https://sharep0int-online.co/:w:/r/sites/security/_layouts/15/Doc.aspx?sourcedoc=Q4Review&user=project.team@company.local",
+      "company.local",
+      "sharep0int-online.co",
+      "DocumentPreview.html sha256=62bc641f5cfa59126a9772d4... risk=HIGH"
+    ],
+    "actions": [
+      "Email quarantined (success)",
+      "IoC added to proxy blocklist (success)",
+      "IoC added to proxy blocklist (success)",
+      "IoC added to proxy blocklist (success)",
+      "Local incident ticket generated (success)"
+    ],
+    "report_path": "C:\\Users\\Meghana\\Downloads\\SOAR_PROJECT\\reports\\INC-20260523-054650.md",
+    "mitre": "T1566 - Phishing, T1598 - Phishing for Information"
+  },
+  {
+    "timestamp": "2026-05-23T07:36:03.203242+00:00",
+    "title": ":rotating_light: [HIGH] Phishing Detected",
+    "incident_id": "INC-20260523-073603",
+    "message_id": "sharepoint-tricky-006@sharep0int-online.co",
+    "subject": "Meghana shared \"Q4 Security Review\" with you",
+    "sender": "SharePoint Online <no-reply@sharep0int-online.co>",
+    "risk_score": 100,
+    "severity": "HIGH",
+    "top_iocs": [
+      "https://sharep0int-online.co/:w:/r/sites/security/_layouts/15/Doc.aspx?sourcedoc=Q4Review&user=project.team@company.local",
+      "company.local",
+      "sharep0int-online.co",
+      "DocumentPreview.html sha256=62bc641f5cfa59126a9772d4... risk=HIGH"
+    ],
+    "actions": [
+      "Email quarantined (success)",
+      "IoC added to proxy blocklist (success)",
+      "IoC added to proxy blocklist (success)",
+      "IoC added to proxy blocklist (success)",
+      "Local incident ticket generated (success)"
+    ],
+    "report_path": "C:\\Users\\Meghana\\Downloads\\SOAR_PROJECT\\reports\\INC-20260523-073603.md",
+    "mitre": "T1566 - Phishing, T1598 - Phishing for Information"
+  },
+  {
+    "timestamp": "2026-05-23T07:44:47.753149+00:00",
+    "title": ":rotating_light: [HIGH] Phishing Detected",
+    "incident_id": "INC-20260523-074447",
+    "message_id": "sharepoint-tricky-006@sharep0int-online.co",
+    "subject": "Meghana shared \"Q4 Security Review\" with you",
+    "sender": "SharePoint Online <no-reply@sharep0int-online.co>",
+    "risk_score": 100,
+    "severity": "HIGH",
+    "top_iocs": [
+      "https://sharep0int-online.co/:w:/r/sites/security/_layouts/15/Doc.aspx?sourcedoc=Q4Review&user=project.team@company.local",
+      "company.local",
+      "sharep0int-online.co",
+      "DocumentPreview.html sha256=62bc641f5cfa59126a9772d4... risk=HIGH"
+    ],
+    "actions": [
+      "Email quarantined (success)",
+      "IoC added to proxy blocklist (success)",
+      "IoC added to proxy blocklist (success)",
+      "IoC added to proxy blocklist (success)",
+      "Local incident ticket generated (success)"
+    ],
+    "report_path": "C:\\Users\\Meghana\\Downloads\\SOAR_PROJECT\\reports\\INC-20260523-074447.md",
+    "mitre": "T1566 - Phishing, T1598 - Phishing for Information"
+  },
+  {
+    "timestamp": "2026-05-23T08:13:57.702461+00:00",
+    "title": ":rotating_light: [HIGH] Phishing Detected",
+    "incident_id": "INC-20260523-081357",
+    "message_id": "sharepoint-tricky-006@sharep0int-online.co",
+    "subject": "Meghana shared \"Q4 Security Review\" with you",
+    "sender": "SharePoint Online <no-reply@sharep0int-online.co>",
+    "risk_score": 100,
+    "severity": "HIGH",
+    "top_iocs": [
+      "https://sharep0int-online.co/:w:/r/sites/security/_layouts/15/Doc.aspx?sourcedoc=Q4Review&user=project.team@company.local",
+      "company.local",
+      "sharep0int-online.co",
+      "DocumentPreview.html sha256=62bc641f5cfa59126a9772d4... risk=HIGH"
+    ],
+    "actions": [
+      "Email quarantined (success)",
+      "IoC added to proxy blocklist (success)",
+      "IoC added to proxy blocklist (success)",
+      "IoC added to proxy blocklist (success)",
+      "Local incident ticket generated (success)"
+    ],
+    "report_path": "C:\\Users\\Meghana\\Downloads\\SOAR_PROJECT\\reports\\INC-20260523-081357.md",
+    "mitre": "T1566 - Phishing, T1598 - Phishing for Information"
+  }
+]

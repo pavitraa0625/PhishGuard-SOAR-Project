@@ -1,0 +1,17 @@
+From: Company Newsletter <news@newsletter.example.org>
+To: employee@company.local
+Subject: Weekly security awareness newsletter
+Date: Sat, 23 May 2026 10:15:00 +0530
+Message-ID: <newsletter-004@newsletter.example.org>
+MIME-Version: 1.0
+Content-Type: text/plain; charset=UTF-8
+
+Hello team,
+
+This week we are sharing password hygiene tips and upcoming cyber security training dates.
+
+Read more at:
+https://newsletter.example.org/security-awareness
+
+Regards,
+Security Awareness Team

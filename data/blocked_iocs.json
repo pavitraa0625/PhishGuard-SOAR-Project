@@ -1,0 +1,135 @@
+[
+  {
+    "timestamp": "2026-05-23T04:45:19.231703+00:00",
+    "ioc": "company.local",
+    "severity": "HIGH",
+    "risk_score": 100,
+    "control": "mock_proxy_blocklist"
+  },
+  {
+    "timestamp": "2026-05-23T04:45:19.236084+00:00",
+    "ioc": "http://m365-secure-login.com/reset?user=employee@company.local",
+    "severity": "HIGH",
+    "risk_score": 100,
+    "control": "mock_proxy_blocklist"
+  },
+  {
+    "timestamp": "2026-05-23T04:45:19.239806+00:00",
+    "ioc": "m365-secure-login.com",
+    "severity": "HIGH",
+    "risk_score": 100,
+    "control": "mock_proxy_blocklist"
+  },
+  {
+    "timestamp": "2026-05-23T04:45:19.242470+00:00",
+    "ioc": "micros0ft-alerts.com",
+    "severity": "HIGH",
+    "risk_score": 100,
+    "control": "mock_proxy_blocklist"
+  },
+  {
+    "timestamp": "2026-05-23T05:10:35.116335+00:00",
+    "ioc": "http://secure-bank-verify.net/customer/restore",
+    "severity": "HIGH",
+    "risk_score": 100,
+    "control": "mock_proxy_blocklist"
+  },
+  {
+    "timestamp": "2026-05-23T05:10:35.116335+00:00",
+    "ioc": "secure-bank-verify.net",
+    "severity": "HIGH",
+    "risk_score": 100,
+    "control": "mock_proxy_blocklist"
+  },
+  {
+    "timestamp": "2026-05-23T05:10:35.160008+00:00",
+    "ioc": "http://payroll-update.example/profile",
+    "severity": "HIGH",
+    "risk_score": 83,
+    "control": "mock_proxy_blocklist"
+  },
+  {
+    "timestamp": "2026-05-23T05:10:35.165647+00:00",
+    "ioc": "payroll-update.example",
+    "severity": "HIGH",
+    "risk_score": 83,
+    "control": "mock_proxy_blocklist"
+  },
+  {
+    "timestamp": "2026-05-23T05:38:01.909577+00:00",
+    "ioc": "http://payment-verify-alert.com/invoice/login?email=finance@company.local",
+    "severity": "HIGH",
+    "risk_score": 100,
+    "control": "mock_proxy_blocklist"
+  },
+  {
+    "timestamp": "2026-05-23T05:38:01.909577+00:00",
+    "ioc": "payment-verify-alert.com",
+    "severity": "HIGH",
+    "risk_score": 100,
+    "control": "mock_proxy_blocklist"
+  },
+  {
+    "timestamp": "2026-05-23T05:46:50.424847+00:00",
+    "ioc": "https://sharep0int-online.co/:w:/r/sites/security/_layouts/15/Doc.aspx?sourcedoc=Q4Review&user=project.team@company.local",
+    "severity": "HIGH",
+    "risk_score": 100,
+    "control": "mock_proxy_blocklist"
+  },
+  {
+    "timestamp": "2026-05-23T05:46:50.431637+00:00",
+    "ioc": "sharep0int-online.co",
+    "severity": "HIGH",
+    "risk_score": 100,
+    "control": "mock_proxy_blocklist"
+  },
+  {
+    "timestamp": "2026-05-23T06:18:16.215692+00:00",
+    "ioc": "bl.students.amrita.edu",
+    "severity": "HIGH",
+    "risk_score": 100,
+    "control": "mock_proxy_blocklist"
+  },
+  {
+    "timestamp": "2026-05-23T06:18:16.222896+00:00",
+    "ioc": "https://unique-humans-559749.framer.app/",
+    "severity": "HIGH",
+    "risk_score": 100,
+    "control": "mock_proxy_blocklist"
+  },
+  {
+    "timestamp": "2026-05-23T06:18:16.226241+00:00",
+    "ioc": "unique-humans-559749.framer.app",
+    "severity": "HIGH",
+    "risk_score": 100,
+    "control": "mock_proxy_blocklist"
+  },
+  {
+    "timestamp": "2026-05-23T08:34:43.641434+00:00",
+    "ioc": "11252539.brevosend.com",
+    "severity": "HIGH",
+    "risk_score": 74,
+    "control": "mock_proxy_blocklist"
+  },
+  {
+    "timestamp": "2026-05-23T08:34:43.642881+00:00",
+    "ioc": "bbcfcfdj.r.bh.d.sendibt3.com",
+    "severity": "HIGH",
+    "risk_score": 74,
+    "control": "mock_proxy_blocklist"
+  },
+  {
+    "timestamp": "2026-05-23T08:34:43.643387+00:00",
+    "ioc": "https://bbcfcfdj.r.bh.d.sendibt3.com/tr/cl/WQ1cM8dBehg6VBt89Bj0vOWEKxNDVr2xLUVB1o4GMdYA6qjBl1EUnLJlh7HdEGmv0sDwGte29EckI2Wqzs3OIQPCPZwZm9zY03SbJZi3RiXOrnwsMABB8yfo6MgpZaOgsiSPAUDMVlpJUxebStVG47r-dlPA_s4RsA9WlGrm2dQmfwhqjblUYAVy5LIn6fowS228I7tI6J22QjSLqlrKA1bzV5XrU6GgTYE90qKAsmG8U8LSit_nVtSPkz5JZi4Zp5aUbvmgsIkwxN4G06nPefx1N0QC79tMGDWBMjHKvAsLyB305QMktYf8xLHg8oTsMsWUfsBZD1CrYIgC9gxH5Jw6jyhBNfV2-WYbdkdoau_MhtPJcQybGRG_dvlxJZaBGW1tVQRYwLRTU47cYTl6lsFBGk8iJmjEArDbpwj4OT0YTbczZFIrXUtM5EEZBF6jfHKomOL5I0YXjWC-Q8fhXQwgX3NiSF4-gtMBxP4aN3rXM2vwXVmEtYLDThgVM9SmMnR_njEJbkWLPmfZ0tX1T4QGjlmGNR8mYb39jFPwRhH5eKxXmfF2EYQm",
+    "severity": "HIGH",
+    "risk_score": 74,
+    "control": "mock_proxy_blocklist"
+  },
+  {
+    "timestamp": "2026-05-23T08:34:43.644107+00:00",
+    "ioc": "https://bbcfcfdj.r.bh.d.sendibt3.com/tr/op/RDyQ-siP3UQ1GicAhxMCLgtLbdvbByzMNhZHOpyFqk45RT7I_z8bcDoxnCnxolAZdlia7CEe9jxTUAA1AScsbZFEscPXNYxPfBOk2BWxrsnXPeR8bVTFE-5GzEpnASCawLjbC0XTkDGRv6n-cgYQ2KOE8X8yGGhn16bqqHJ6H7-PKVJEIL_DCaSA7hl7gy6To--8UjvNcd5fUixPjjWkynP5f97by1npHnmmatB8b2-gmzl8g8gqH8E",
+    "severity": "HIGH",
+    "risk_score": 74,
+    "control": "mock_proxy_blocklist"
+  }
+]

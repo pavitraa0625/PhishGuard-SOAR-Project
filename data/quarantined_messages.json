@@ -1,0 +1,226 @@
+[
+  {
+    "timestamp": "2026-05-23T04:45:19.224476+00:00",
+    "message_id": "m365-phish-001@micros0ft-alerts.com",
+    "sender": "Microsoft Security Team <security@micros0ft-alerts.com>",
+    "subject": "Urgent: Microsoft 365 password reset required",
+    "severity": "HIGH",
+    "risk_score": 100
+  },
+  {
+    "timestamp": "2026-05-23T05:04:59.528765+00:00",
+    "message_id": "m365-phish-001@micros0ft-alerts.com",
+    "sender": "Microsoft Security Team <security@micros0ft-alerts.com>",
+    "subject": "Urgent: Microsoft 365 password reset required",
+    "severity": "MEDIUM",
+    "risk_score": 48
+  },
+  {
+    "timestamp": "2026-05-23T05:10:25.809889+00:00",
+    "message_id": "m365-phish-001@micros0ft-alerts.com",
+    "sender": "Microsoft Security Team <security@micros0ft-alerts.com>",
+    "subject": "Urgent: Microsoft 365 password reset required",
+    "severity": "HIGH",
+    "risk_score": 100
+  },
+  {
+    "timestamp": "2026-05-23T05:10:35.107988+00:00",
+    "message_id": "bank-phish-002@secure-bank-verify.net",
+    "sender": "Secure Bank Alerts <alerts@secure-bank-verify.net>",
+    "subject": "Payment blocked: verify your account now",
+    "severity": "HIGH",
+    "risk_score": 100
+  },
+  {
+    "timestamp": "2026-05-23T05:10:35.132365+00:00",
+    "message_id": "m365-phish-001@micros0ft-alerts.com",
+    "sender": "Microsoft Security Team <security@micros0ft-alerts.com>",
+    "subject": "Urgent: Microsoft 365 password reset required",
+    "severity": "HIGH",
+    "risk_score": 100
+  },
+  {
+    "timestamp": "2026-05-23T05:10:35.157996+00:00",
+    "message_id": "payroll-suspicious-003@payroll-update.example",
+    "sender": "HR Payroll <payroll@payroll-update.example>",
+    "subject": "Payroll update required before salary release",
+    "severity": "HIGH",
+    "risk_score": 83
+  },
+  {
+    "timestamp": "2026-05-23T05:11:06.902747+00:00",
+    "message_id": "bank-phish-002@secure-bank-verify.net",
+    "sender": "Secure Bank Alerts <alerts@secure-bank-verify.net>",
+    "subject": "Payment blocked: verify your account now",
+    "severity": "HIGH",
+    "risk_score": 100
+  },
+  {
+    "timestamp": "2026-05-23T05:11:06.919677+00:00",
+    "message_id": "m365-phish-001@micros0ft-alerts.com",
+    "sender": "Microsoft Security Team <security@micros0ft-alerts.com>",
+    "subject": "Urgent: Microsoft 365 password reset required",
+    "severity": "HIGH",
+    "risk_score": 100
+  },
+  {
+    "timestamp": "2026-05-23T05:11:06.934213+00:00",
+    "message_id": "payroll-suspicious-003@payroll-update.example",
+    "sender": "HR Payroll <payroll@payroll-update.example>",
+    "subject": "Payroll update required before salary release",
+    "severity": "HIGH",
+    "risk_score": 71
+  },
+  {
+    "timestamp": "2026-05-23T05:11:33.158196+00:00",
+    "message_id": "bank-phish-002@secure-bank-verify.net",
+    "sender": "Secure Bank Alerts <alerts@secure-bank-verify.net>",
+    "subject": "Payment blocked: verify your account now",
+    "severity": "HIGH",
+    "risk_score": 100
+  },
+  {
+    "timestamp": "2026-05-23T05:11:33.174984+00:00",
+    "message_id": "m365-phish-001@micros0ft-alerts.com",
+    "sender": "Microsoft Security Team <security@micros0ft-alerts.com>",
+    "subject": "Urgent: Microsoft 365 password reset required",
+    "severity": "HIGH",
+    "risk_score": 100
+  },
+  {
+    "timestamp": "2026-05-23T05:11:33.195522+00:00",
+    "message_id": "payroll-suspicious-003@payroll-update.example",
+    "sender": "HR Payroll <payroll@payroll-update.example>",
+    "subject": "Payroll update required before salary release",
+    "severity": "MEDIUM",
+    "risk_score": 65
+  },
+  {
+    "timestamp": "2026-05-23T05:32:22.742228+00:00",
+    "message_id": "m365-phish-001@micros0ft-alerts.com",
+    "sender": "Microsoft Security Team <security@micros0ft-alerts.com>",
+    "subject": "Urgent: Microsoft 365 password reset required",
+    "severity": "HIGH",
+    "risk_score": 100
+  },
+  {
+    "timestamp": "2026-05-23T05:38:01.904339+00:00",
+    "message_id": "invoice-attachment-005@payment-verify-alert.com",
+    "sender": "Billing Support <billing@payment-verify-alert.com>",
+    "subject": "Urgent invoice payment verification required",
+    "severity": "HIGH",
+    "risk_score": 100
+  },
+  {
+    "timestamp": "2026-05-23T05:38:01.921539+00:00",
+    "message_id": "bank-phish-002@secure-bank-verify.net",
+    "sender": "Secure Bank Alerts <alerts@secure-bank-verify.net>",
+    "subject": "Payment blocked: verify your account now",
+    "severity": "HIGH",
+    "risk_score": 100
+  },
+  {
+    "timestamp": "2026-05-23T05:38:01.930170+00:00",
+    "message_id": "m365-phish-001@micros0ft-alerts.com",
+    "sender": "Microsoft Security Team <security@micros0ft-alerts.com>",
+    "subject": "Urgent: Microsoft 365 password reset required",
+    "severity": "HIGH",
+    "risk_score": 100
+  },
+  {
+    "timestamp": "2026-05-23T05:38:01.946807+00:00",
+    "message_id": "payroll-suspicious-003@payroll-update.example",
+    "sender": "HR Payroll <payroll@payroll-update.example>",
+    "subject": "Payroll update required before salary release",
+    "severity": "MEDIUM",
+    "risk_score": 65
+  },
+  {
+    "timestamp": "2026-05-23T05:38:17.770100+00:00",
+    "message_id": "invoice-attachment-005@payment-verify-alert.com",
+    "sender": "Billing Support <billing@payment-verify-alert.com>",
+    "subject": "Urgent invoice payment verification required",
+    "severity": "HIGH",
+    "risk_score": 100
+  },
+  {
+    "timestamp": "2026-05-23T05:44:28.103922+00:00",
+    "message_id": "invoice-attachment-005@payment-verify-alert.com",
+    "sender": "Billing Support <billing@payment-verify-alert.com>",
+    "subject": "Urgent invoice payment verification required",
+    "severity": "HIGH",
+    "risk_score": 100
+  },
+  {
+    "timestamp": "2026-05-23T05:46:50.419429+00:00",
+    "message_id": "sharepoint-tricky-006@sharep0int-online.co",
+    "sender": "SharePoint Online <no-reply@sharep0int-online.co>",
+    "subject": "Meghana shared \"Q4 Security Review\" with you",
+    "severity": "HIGH",
+    "risk_score": 100
+  },
+  {
+    "timestamp": "2026-05-23T05:50:04.354531+00:00",
+    "message_id": "invoice-attachment-005@payment-verify-alert.com",
+    "sender": "Billing Support <billing@payment-verify-alert.com>",
+    "subject": "Urgent invoice payment verification required",
+    "severity": "HIGH",
+    "risk_score": 100
+  },
+  {
+    "timestamp": "2026-05-23T05:58:03.720666+00:00",
+    "message_id": "sharepoint-tricky-006@sharep0int-online.co",
+    "sender": "SharePoint Online <no-reply@sharep0int-online.co>",
+    "subject": "Meghana shared \"Q4 Security Review\" with you",
+    "severity": "HIGH",
+    "risk_score": 87
+  },
+  {
+    "timestamp": "2026-05-23T06:18:16.208726+00:00",
+    "message_id": "MAZPR01MB8164CFD7F2E9B823F6EBE1DBA60F2@MAZPR01MB8164.INDPRD01.PROD.OUTLOOK.COM",
+    "sender": "Kapileswarreddy <BL.EN.R4ECE24006@bl.students.amrita.edu>",
+    "subject": "INFORMATION: MICROSOFT OUTLOOK",
+    "severity": "HIGH",
+    "risk_score": 100
+  },
+  {
+    "timestamp": "2026-05-23T07:07:21.857936+00:00",
+    "message_id": "sharepoint-tricky-006@sharep0int-online.co",
+    "sender": "SharePoint Online <no-reply@sharep0int-online.co>",
+    "subject": "Meghana shared \"Q4 Security Review\" with you",
+    "severity": "HIGH",
+    "risk_score": 87
+  },
+  {
+    "timestamp": "2026-05-23T07:36:03.190423+00:00",
+    "message_id": "sharepoint-tricky-006@sharep0int-online.co",
+    "sender": "SharePoint Online <no-reply@sharep0int-online.co>",
+    "subject": "Meghana shared \"Q4 Security Review\" with you",
+    "severity": "HIGH",
+    "risk_score": 100
+  },
+  {
+    "timestamp": "2026-05-23T07:44:47.736971+00:00",
+    "message_id": "sharepoint-tricky-006@sharep0int-online.co",
+    "sender": "SharePoint Online <no-reply@sharep0int-online.co>",
+    "subject": "Meghana shared \"Q4 Security Review\" with you",
+    "severity": "HIGH",
+    "risk_score": 100
+  },
+  {
+    "timestamp": "2026-05-23T08:13:57.685939+00:00",
+    "message_id": "sharepoint-tricky-006@sharep0int-online.co",
+    "sender": "SharePoint Online <no-reply@sharep0int-online.co>",
+    "subject": "Meghana shared \"Q4 Security Review\" with you",
+    "severity": "HIGH",
+    "risk_score": 100
+  },
+  {
+    "timestamp": "2026-05-23T08:34:43.635027+00:00",
+    "message_id": "202605181447.22467640511@smtp-relay.sendinblue.com",
+    "sender": "FindIt <meghanapandu13@11252539.brevosend.com>",
+    "subject": "Reset Your Password",
+    "severity": "HIGH",
+    "risk_score": 74
+  }
+]

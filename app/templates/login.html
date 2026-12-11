@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Login | {{ app_name }}</title>
+    <link rel="stylesheet" href="/static/styles.css">
+  </head>
+  <body class="login-body">
+    <main class="login-shell">
+      <section class="login-panel">
+        <div class="brand login-brand">
+          <div class="brand-mark">PG</div>
+          <div>
+            <strong>{{ app_name }}</strong>
+            <span>Secure analyst access</span>
+          </div>
+        </div>
+
+        <div class="login-copy">
+          <p class="eyebrow">SOC authentication</p>
+          <h1>Sign in to the phishing response console</h1>
+          <p>Access is restricted to analysts handling SOAR phishing triage.</p>
+        </div>
+
+        <form class="login-form" method="post" action="/login">
+          <label for="username">Analyst username</label>
+          <input id="username" name="username" type="text" autocomplete="username" required>
+
+          <label for="password">Password</label>
+          <input id="password" name="password" type="password" autocomplete="current-password" required>
+
+          {% if error %}
+          <div class="login-error">{{ error }}</div>
+          {% endif %}
+
+          <button type="submit">Enter SOC Console</button>
+        </form>
+
+        <div class="login-hint">
+          Demo default: <code>analyst</code> / <code>phishguard123</code>
+        </div>
+      </section>
+    </main>
+  </body>
+</html>

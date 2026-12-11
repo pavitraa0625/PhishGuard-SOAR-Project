@@ -1,0 +1,72 @@
+{
+  "micros0ft-alerts.com": {
+    "source": "MockIntel",
+    "verdict": "malicious",
+    "score": 88,
+    "details": {
+      "category": "brand impersonation",
+      "tags": ["phishing", "credential-harvesting", "T1566"]
+    }
+  },
+  "m365-secure-login.com": {
+    "source": "MockIntel",
+    "verdict": "malicious",
+    "score": 92,
+    "details": {
+      "category": "credential phishing",
+      "tags": ["microsoft-impersonation", "T1598"]
+    }
+  },
+  "secure-bank-verify.net": {
+    "source": "MockIntel",
+    "verdict": "malicious",
+    "score": 90,
+    "details": {
+      "category": "banking phishing",
+      "tags": ["phishing", "credential-theft"]
+    }
+  },
+  "payment-verify-alert.com": {
+    "source": "MockIntel",
+    "verdict": "malicious",
+    "score": 86,
+    "details": {
+      "category": "invoice phishing",
+      "tags": ["phishing", "html-attachment", "credential-theft"]
+    }
+  },
+  "sharep0int-online.co": {
+    "source": "MockIntel",
+    "verdict": "suspicious",
+    "score": 62,
+    "details": {
+      "category": "lookalike collaboration phishing",
+      "tags": ["sharepoint-impersonation", "html-attachment", "credential-harvesting"]
+    }
+  },
+  "payroll-update.example": {
+    "source": "MockIntel",
+    "verdict": "suspicious",
+    "score": 32,
+    "details": {
+      "category": "suspicious lookalike",
+      "tags": ["hr-themed", "credential-harvesting"]
+    }
+  },
+  "newsletter.example.org": {
+    "source": "MockIntel",
+    "verdict": "clean",
+    "score": 0,
+    "details": {
+      "category": "known benign sender"
+    }
+  },
+  "*.html": {
+    "source": "MockIntel",
+    "verdict": "suspicious",
+    "score": 45,
+    "details": {
+      "category": "HTML attachment hash placeholder"
+    }
+  }
+}

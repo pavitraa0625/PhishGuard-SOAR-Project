@@ -1,0 +1,16 @@
+From: Microsoft Security Team <security@micros0ft-alerts.com>
+To: employee@company.local
+Subject: Urgent: Microsoft 365 password reset required
+Date: Sat, 23 May 2026 10:00:00 +0530
+Message-ID: <m365-phish-001@micros0ft-alerts.com>
+MIME-Version: 1.0
+Content-Type: text/plain; charset=UTF-8
+
+Your Microsoft 365 account password will expire today.
+
+To avoid account suspension, verify your login immediately:
+http://m365-secure-login.com/reset?user=employee@company.local
+
+This security alert was generated because your MFA session could not be authenticated.
+
+Microsoft Security Team

@@ -1,0 +1,277 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>{{ app_name }}</title>
+    <link rel="stylesheet" href="/static/styles.css">
+  </head>
+  <body>
+    <div class="app-shell">
+      <aside class="sidebar">
+        <div class="brand">
+          <div class="brand-mark">PG</div>
+          <div>
+            <strong>{{ app_name }}</strong>
+            <span>Phishing SOAR</span>
+          </div>
+        </div>
+
+        <nav class="side-nav" aria-label="Primary navigation">
+          <a class="active" href="#dashboard">Dashboard</a>
+          <a href="#analysis">Email Analysis</a>
+          <a href="#intel">Threat Intelligence</a>
+          <a href="#incidents">Incidents</a>
+          <a href="#reports">Reports</a>
+          <a href="#settings">Settings</a>
+        </nav>
+
+        <div class="sidebar-card">
+          <span class="metric-label">Automation SLA</span>
+          <strong>&lt; 60s</strong>
+          <p>Target response window for phishing triage.</p>
+        </div>
+      </aside>
+
+      <div class="workspace">
+        <header class="topbar">
+          <div>
+            <p class="eyebrow">Security Operations Center</p>
+            <h1>Phishing Response Command Center</h1>
+          </div>
+          <div class="top-actions">
+            <div class="system-status"><span></span> Live system online</div>
+            <button class="icon-button" type="button" aria-label="Notifications">N</button>
+            <div class="analyst-profile">
+              <div class="avatar">SM</div>
+              <div>
+                <strong>Analyst Meghana</strong>
+                <span>Tier 1 SOC</span>
+              </div>
+            </div>
+            <a class="logout-link" href="/logout">Logout</a>
+          </div>
+        </header>
+
+        <main class="layout" id="dashboard">
+          <section class="hero-panel panel">
+            <div>
+              <p class="eyebrow">Automated phishing triage</p>
+              <h2>Investigate, enrich, contain, and ticket in one playbook.</h2>
+              <p class="hero-copy">
+                Upload a reported email or run a curated sample. The system extracts IoCs, checks threat intelligence,
+                scores risk, triggers response actions, and generates evidence.
+              </p>
+            </div>
+            <div class="scan-orbit" aria-hidden="true">
+              <div class="scan-core"></div>
+              <span></span><span></span><span></span>
+            </div>
+          </section>
+
+          <section class="panel control-panel" id="analysis">
+            <div class="section-head">
+              <div>
+                <p class="eyebrow">Email intake</p>
+                <h2>Run Phishing Playbook</h2>
+              </div>
+              <span class="mode">{% if mock_mode %}Mock Demo{% else %}Live API{% endif %}</span>
+            </div>
+            <form id="playbookForm">
+              <label for="sampleName">Sample email</label>
+              <select id="sampleName" name="sample_name">
+                <option value="">Upload custom .eml instead</option>
+                {% for sample in samples %}
+                <option value="{{ sample }}" {% if sample == "tricky_sharepoint_document.eml" %}selected{% endif %}>{{ sample }}</option>
+                {% endfor %}
+              </select>
+
+              <label for="emailFile">Upload .eml</label>
+              <input id="emailFile" name="email_file" type="file" accept=".eml,message/rfc822">
+
+              <button type="submit">Run Playbook</button>
+            </form>
+            <div id="status" class="status idle">Ready for investigation</div>
+          </section>
+
+          <section class="panel score-panel">
+            <div class="section-head">
+              <div>
+                <p class="eyebrow">Current incident</p>
+                <h2>Threat Score Meter</h2>
+              </div>
+              <span id="severityBadge" class="badge">No Run</span>
+            </div>
+            <div class="score-meter" style="--score: 0">
+              <div class="score-ring">
+                <strong id="riskScore">-</strong>
+                <span>risk score</span>
+              </div>
+            </div>
+            <div class="incident-strip">
+              <div>
+                <span class="metric-label">Incident</span>
+                <strong id="incidentId">-</strong>
+              </div>
+              <div>
+                <span class="metric-label">Runtime</span>
+                <strong id="runtime">-</strong>
+              </div>
+            </div>
+          </section>
+
+          <section class="panel integration-panel">
+            <div class="section-head">
+              <div>
+                <p class="eyebrow">Deployment posture</p>
+                <h2>Integration Mode</h2>
+              </div>
+            </div>
+            <div class="integration-grid">
+              {% for name, value in integration_modes.items() %}
+              <div>
+                <span class="metric-label">{{ name.replace('_', ' ') }}</span>
+                <strong>{{ value }}</strong>
+              </div>
+              {% endfor %}
+            </div>
+          </section>
+
+          <section class="panel timeline-panel">
+            <div class="section-head">
+              <div>
+                <p class="eyebrow">Automation workflow</p>
+                <h2>Threat Timeline</h2>
+              </div>
+              <span class="pulse-dot">Scanning</span>
+            </div>
+            <ol class="timeline" id="timeline">
+              <li>Email received</li>
+              <li>IoCs extracted</li>
+              <li>Threat intel lookup</li>
+              <li>Risk analysis complete</li>
+              <li>Email quarantined</li>
+              <li>Slack alert sent</li>
+              <li>Incident ticket generated</li>
+            </ol>
+          </section>
+
+          <section class="panel actions-panel">
+            <div class="section-head">
+              <div>
+                <p class="eyebrow">Containment</p>
+                <h2>Automated Actions</h2>
+              </div>
+            </div>
+            <div id="actionCards" class="action-grid">
+              <div class="action-card pending"><span>URL Blocked</span><strong>Pending</strong><small>Awaiting verdict</small></div>
+              <div class="action-card pending"><span>Email Quarantined</span><strong>Pending</strong><small>Awaiting verdict</small></div>
+              <div class="action-card pending"><span>Alert Sent</span><strong>Pending</strong><small>Slack not notified</small></div>
+              <div class="action-card pending"><span>Ticket Created</span><strong>Pending</strong><small>No incident yet</small></div>
+              <div class="action-card pending"><span>Report Generated</span><strong>Pending</strong><small>Evidence pending</small></div>
+            </div>
+          </section>
+
+          <section class="panel ioc-panel">
+            <div class="section-head">
+              <div>
+                <p class="eyebrow">Email analysis</p>
+                <h2>Extracted IoCs</h2>
+              </div>
+            </div>
+            <div class="table-wrap">
+              <table>
+                <thead>
+                  <tr>
+                    <th>Type</th>
+                    <th>Value</th>
+                  </tr>
+                </thead>
+                <tbody id="iocTable">
+                  <tr><td colspan="2">Run the playbook to view IoCs.</td></tr>
+                </tbody>
+              </table>
+            </div>
+          </section>
+
+          <section class="panel intel-panel" id="intel">
+            <div class="section-head">
+              <div>
+                <p class="eyebrow">Enrichment</p>
+                <h2>Threat Intelligence</h2>
+              </div>
+            </div>
+            <div class="table-wrap">
+              <table>
+                <thead>
+                  <tr>
+                    <th>IoC</th>
+                    <th>Source</th>
+                    <th>Verdict</th>
+                    <th>Score</th>
+                    <th>Details</th>
+                  </tr>
+                </thead>
+                <tbody id="intelTable">
+                  <tr><td colspan="5">No enrichment yet.</td></tr>
+                </tbody>
+              </table>
+            </div>
+          </section>
+
+          <section class="panel live-feed">
+            <div class="section-head">
+              <div>
+                <p class="eyebrow">Live attack feed</p>
+                <h2>Security Event Logs</h2>
+              </div>
+            </div>
+            <div class="terminal-feed" id="eventLog">
+              <p><span>10:14:03</span> inbound report queued from SOC mailbox</p>
+              <p><span>10:14:08</span> URLScan worker ready</p>
+              <p><span>10:14:12</span> VirusTotal quota healthy</p>
+              <p><span>10:14:17</span> Jira connector authenticated</p>
+            </div>
+          </section>
+
+          <section class="panel incidents-panel" id="incidents">
+            <div class="section-head">
+              <div>
+                <p class="eyebrow">SQLite incident store</p>
+                <h2>Recent Incidents</h2>
+              </div>
+            </div>
+            <div class="table-wrap">
+              <table>
+                <thead>
+                  <tr>
+                    <th>Incident</th>
+                    <th>Severity</th>
+                    <th>Score</th>
+                    <th>Subject</th>
+                  </tr>
+                </thead>
+                <tbody id="recentIncidents">
+                  <tr><td colspan="4">No stored incidents yet.</td></tr>
+                </tbody>
+              </table>
+            </div>
+          </section>
+
+          <section class="panel report-panel" id="reports">
+            <div class="section-head">
+              <div>
+                <p class="eyebrow">Incident report</p>
+                <h2>Response Ticket</h2>
+              </div>
+              <button class="secondary-button" id="exportPdfButton" type="button" disabled>Export PDF</button>
+            </div>
+            <div id="ticketSummary" class="ticket-empty">No incident generated yet.</div>
+          </section>
+        </main>
+      </div>
+    </div>
+
+    <script src="/static/app.js"></script>
+  </body>
+</html>
